@@ -7,6 +7,12 @@ A World of Warcraft: Forever addon that turns every Mining, Herbalism, and Skinn
 - **Good harvest** (a big haul): a cheerful sound and "GOOD HARVEST! 7x Copper Ore". By default No Whammies learns each material and counts about 3/4 of your best haul of it as good (3+ items until it has seen a few). Set a fixed number in the options or with `/nw good 5`; `/nw good auto` goes back.
 - **Scarce material** (Pyrite, Frilled Lichen, Pristine Leather, ...): jackpot sound and "BIG BUCKS!"
 
+## Screenshots
+
+| Settings | Sounds and test rolls |
+| --- | --- |
+| ![No Whammies options: status, toggles, text size and sound channel](screenshots/options-top.png) | ![No Whammies sound options and test roll buttons](screenshots/options-sounds.png) |
+
 ## Install
 
 1. Download `NoWhammies-vX.Y.Z.zip` from the [latest release](../../releases/latest).
