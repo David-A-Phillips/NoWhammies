@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="logo.png" alt="No Whammies logo: a prize wheel with whammy, jackpot, ore, herb and leather segments" width="256">
+</p>
+
 # No Whammies: Gathering Sounds
 
 A World of Warcraft: Forever addon that turns every Mining, Herbalism, and Skinning gather into a press-your-luck spin. It's made for chasing scarce materials, which the **Bountiful Harvest** Legacy talent makes more common:
