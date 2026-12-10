@@ -9,6 +9,20 @@ A World of Warcraft: Forever addon that turns every Mining, Herbalism, and Skinn
 
 ## Screenshots
 
+### WHAMMY! (a small haul)
+
+![WHAMMY! 1x Peacebloom](screenshots/result-whammy.png)
+
+### GOOD HARVEST! (a big haul)
+
+![GOOD HARVEST! 7x Copper Ore](screenshots/result-good-harvest.png)
+
+### BIG BUCKS! (a scarce material)
+
+![BIG BUCKS! Pyrite](screenshots/result-big-bucks.png)
+
+### Options
+
 | Settings | Sounds and test rolls |
 | --- | --- |
 | ![No Whammies options: status, toggles, text size and sound channel](screenshots/options-top.png) | ![No Whammies sound options and test roll buttons](screenshots/options-sounds.png) |
