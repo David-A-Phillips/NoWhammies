@@ -1,0 +1,13 @@
+## Interface: 16001
+## Title: No Whammies: Gathering Sounds
+## Notes: Press-your-luck sounds for Mining, Herbalism and Skinning. Jackpot on scarce materials (Bountiful Harvest), whammy when you miss!
+## Version: 0.2.0
+## Author: David-A-Phillips
+## X-License: GPL-3.0
+## X-Website: https://github.com/David-A-Phillips/NoWhammies
+## SavedVariables: NoWhammiesDB
+## IconTexture: Interface\Icons\INV_Misc_Coin_01
+## AddonCompartmentFunc: NoWhammies_OnCompartmentClick
+
+Core.lua
+Options.lua
