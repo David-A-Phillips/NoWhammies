@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo.png" alt="No Whammies logo: a prize wheel with whammy, jackpot, ore, herb and leather segments" width="256">
+  <img src="logo.png" alt="No Whammies logo: a lit-up 3x3 board of coin, pickaxe, skinning knife and herb tiles around a red whammy X" width="256">
 </p>
 
 # No Whammies: Gathering Sounds
